@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename='files/css/bootstrap.min.css')}}">
+</head>
+<body>
+
+   <form action="/Register" method="POST" autocomplete="off">
+         <div class="col-md-offset-3 col-md-4">
+            <h3 class="page-header text-primary text-center">Registration</h3>
+            <div class="form_group">
+                <label>Name</label>
+                <input type="text" name="name" class="form_control" required>
+            </div>
+            <div class="form_group">
+                <label>Age</label>
+                <input type="text" name="age" class="form_control" required>
+            </div>
+            
+
+         </div>
+   </form>
+
+</body>
+</html>
